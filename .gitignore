@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
