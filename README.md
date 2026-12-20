@@ -6,13 +6,14 @@ Minha jornada de estudo em computação em nuvem, engenharia de dados e machine 
 
 **AWS Cloud Practitioner Essentials (Português)** — AWS Skill Builder  
 Início: dezembro de 2026.  
-Status: em andamento; Módulo 1 concluído.
+Status: em andamento; Módulo 1 concluído e Módulo 2 em andamento (lições 1 e 2 concluídas).
 
 ## Estudos
 
 | Módulo | Conteúdo | Status |
 |---|---|---|
 | 01 | [Introdução à nuvem](01-cloud-practitioner/modulo-01/README.md) | Concluído |
+| 02 | [Computação na nuvem](01-cloud-practitioner/modulo-02/README.md) | Em andamento — 2/10 lições |
 | Próximos | Novos módulos do curso | A iniciar |
 
 ### Material do Módulo 1
@@ -25,6 +26,11 @@ Status: em andamento; Módulo 1 concluído.
 - [06 — Responsabilidade compartilhada](01-cloud-practitioner/modulo-01/06-responsabilidade-compartilhada.md)
 - [07 — Vocabulário técnico em inglês](01-cloud-practitioner/modulo-01/07-vocabulario.md)
 - [08 — Exercícios autorais e revisão](01-cloud-practitioner/modulo-01/08-revisao.md)
+
+### Material do Módulo 2
+
+- [01 — Introdução ao Amazon EC2](01-cloud-practitioner/modulo-02/01-introducao-ao-amazon-ec2.md)
+- [02 — Tipos de instâncias EC2](01-cloud-practitioner/modulo-02/02-tipos-de-instancias-ec2.md)
 
 ## Aplicação dos conteúdos
 
